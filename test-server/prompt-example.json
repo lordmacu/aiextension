@@ -1,0 +1,9 @@
+{
+  "prompt": "genera una imagen de un gato",
+  "newChat": true,
+  "saveLastMessageOnly": true,
+  "id": null,
+  "extractJson": false,
+  "isImage": true,
+  "focused": true
+}
